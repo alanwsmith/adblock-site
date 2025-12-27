@@ -1,7 +1,7 @@
-# Site Template
+# adblock website
 
-This is my site template for my
-simple site builder generator.
-
+A set of entries to add
+to `/etc/host` or other DNS config to
+black hole ad domains. 
 
 
