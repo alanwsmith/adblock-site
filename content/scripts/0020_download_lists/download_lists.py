@@ -30,8 +30,7 @@ def make_file_list():
 
 def download_files():
     for f in files:
-        download_path = f"{download_dir}/{f[1]}"
-        if not os.path.isfile(download_path):
+        if not os.path.isfile(f[1]):
             print(f"Downloading: {f[0]} - {f[1]}")
             download_file(f[0], f[1])
         else:
@@ -41,13 +40,16 @@ def download_files():
 def download_file(url, file_path):
     dir_path = os.path.dirname(file_path)
     Path(dir_path).mkdir(parents=True, exist_ok=True)
-    with requests.get(url, stream=True) as response:
-        if response.status_code == 200:
-            tmp_file_path = f'{file_path}.tmp'
-            with open(tmp_file_path, 'wb') as f:
-                for chunk in response.iter_content(chunk_size=8192):
-                    f.write(chunk)
-            os.rename(tmp_file_path, file_path)
+    try:
+        with requests.get(url, stream=True, timeout=7) as response:
+            if response.status_code == 200:
+                tmp_file_path = f'{file_path}.tmp'
+                with open(tmp_file_path, 'wb') as f:
+                    for chunk in response.iter_content(chunk_size=8192):
+                        f.write(chunk)
+                os.rename(tmp_file_path, file_path)
+    except:
+        print("ERROR: Could not get file")
 
 if __name__ == "__main__":
     make_file_list()
