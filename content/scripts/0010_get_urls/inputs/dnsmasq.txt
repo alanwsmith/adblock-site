@@ -1,0 +1,30 @@
+<p><a href="https://pgl.yoyo.org/adservers/serverlist.php?hostformat=dnsmasq">YoYo</a> <br>
+<a href="https://gitlab.com/malware-filter/urlhaus-filter#dnsmasq">urlHaus - Malicious</a><br>
+<a href="https://malware-filter.gitlab.io/malware-filter/phishing-filter-dnsmasq.conf">urlHaus - Phishing</a><br>
+<a href="https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/NoFormatting/cpbl-dnsmasq.txt">CombinedPrivacy</a><br>
+<a href="https://badmojr.gitlab.io/1hosts/Lite/dnsmasq.conf">1Hosts lite</a><br>
+<a href="https://badmojr.gitlab.io/1hosts/Pro/dnsmasq.conf">1Hosts Pro</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/ads-dnsmasq.txt">The Block List - ads</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/phishing-dnsmasq.txt">The Block List - phishing</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/redirect-dnsmasq.txt">The Block List - redirect</a> (block sites that redirect from intended site)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/tracking-dnsmasq.txt">The Block list - tracking</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/adobe-dnsmasq.txt">The Block List - Adobe telemetry</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/multi.txt">Hagezi Blocklist - Normal</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/pro.plus.txt">Hagezi Blocklist - Pro++</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.txt">Hagezi Threat Intelligence</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/doh-vpn-proxy-bypass.txt">Hagezi DNS-bypass blocklist</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/dyndns.txt">Hagezi Dynamic DNS blocking</a><br>
+<a href="https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADdnsmasq.txt">KAD Hosts</a><br>
+<a href="https://oooo.b-cdn.net/blahdns/blahdns_dnsmasq.conf">BlahDNS Blacklist</a> (download)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/abuse-dnsmasq.txt">BlockListProject Abuse</a> (sites meant to deceive)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/ads-dnsmasq.txt">BlockListProject Ads</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/crypto-dnsmasq.txt">BlockListProject Cryptojacking</a> (may break normal crypto sites)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/malware-dnsmasq.txt">BlockListProject Malware</a> (sites that host malware)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/phishing-dnsmasq.txt">BlockListProject Phishing</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/ransomware-dnsmasq.txt">BlockListProject Ransomeware</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/redirect-dnsmasq.txt">BlockListProject Redirect</a> (block sites that redirect from intended site)<br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/scam-dnsmasq.txt">BlockListProject Scam</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/tracking-dnsmasq.txt">BlockListProject Tracking</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/smart-tv-dnsmasq.txt">BlockListProject SmartTV</a><br>
+<a href="https://blocklistproject.github.io/Lists/dnsmasq-version/adobe-dnsmasq.txt">BlockListProject Adobe Telemetry</a>  </p>
+

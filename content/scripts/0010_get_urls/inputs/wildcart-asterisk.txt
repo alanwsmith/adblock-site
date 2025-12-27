@@ -1,0 +1,5 @@
+<p>For use with software like OPNSense and YogaDNS
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/multi.txt">Hagezi Blocklist - Normal</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.txt">Hagezi Threat Intelligence</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt">Hagezi DNS-bypass blocklist</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/dyndns.txt">Hagezi Dynamic DNS blocking</a>  </p>

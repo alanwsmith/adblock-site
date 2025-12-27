@@ -1,0 +1,4 @@
+<p><a href="https://pgl.yoyo.org/adservers/serverlist.php?hostformat=littlesnitch">YoYo</a> <br>
+<a href="https://badmojr.gitlab.io/1hosts/Lite/snitch.rules">1Hosts lite</a><br>
+<a href="https://badmojr.gitlab.io/1hosts/Pro/snitch.rules">1Hosts Pro</a>  </p>
+

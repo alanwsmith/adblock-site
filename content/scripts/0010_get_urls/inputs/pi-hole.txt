@@ -1,0 +1,12 @@
+<p>Most should work with browser extensions adblockers as well. 
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt">Hagezi Blocklist - Normal</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt">Hagezi Blocklist - Pro++</a>  (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt">Hagezi Threat Intelligence</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt">Hagezi DNS-bypass Blocklist</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt">Hagezi Dynamic DNS blocking</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/crypto">RpiList - Crypto</a><br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware">RpiList - Malware</a><br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/MS-Office-Telemetry">RpiList - MSOffice Telemetry</a><br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe">RpiList - Phishing-Angriffe</a><br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Win10Telemetry">RpiList - Windows 10 Telemetry</a>  </p>
+

@@ -1,0 +1,12 @@
+<p><a href="https://pgl.yoyo.org/adservers/serverlist.php?hostformat=unbound">YoYo</a> <br>
+<a href="https://o0.pages.dev/Lite/unbound.conf">1Hosts lite</a><br>
+<a href="https://badmojr.gitlab.io/1hosts/Pro/unbound.conf">1Hosts Pro</a><br>
+<a href="https://raw.githubusercontent.com/ph00lt0/blocklists/master/unbound-blocklist.txt">ph00lt0 Blocklist</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/unbound/multi.blacklist.conf">Hagezi Blocklist - Normal</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/unbound/pro.plus.blacklist.conf">Hagezi Blocklist - Pro++</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/unbound/tif.blacklist.conf">Hagezi Threat Intelligence</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/unbound/doh-vpn-proxy-bypass.blacklist.conf">Hagezi DNS-bypass Blocklist</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/unbound/dyndns.blacklist.conf">Hagezi Dynamic DNS blocking</a><br>
+<a href="https://oooo.b-cdn.net/blahdns/blahdns_unbound.conf">BlahDNS Blacklist</a> (download)<br>
+<a href="https://github.com/nickspaargaren/no-google/raw/master/pihole-google-unbound.conf">No-google Blocklist</a>  </p>
+

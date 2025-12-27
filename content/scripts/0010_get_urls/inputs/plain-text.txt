@@ -1,0 +1,99 @@
+<p>These should work with many, including AdGuard Home and pi-hole<br>
+Domains are generally better than IP lists, because they won’t change names as often, an IP can have multiple domains (less false positives), blocks before HTTPS connection. <br>
+<a href="https://raw.githubusercontent.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/master/domains/domains0.list">Ultimate Hosts Blacklist Domain-0</a> (5 mb)<br>
+<a href="https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/raw/master/domains/domains1.list">Ultimate Hosts Blacklist Domain-1</a> (5 mb)<br>
+<a href="https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/raw/master/domains/domains2.list">Ultimate Hosts Blacklist Domain-2</a> (4 mb)<br>
+<a href="https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/raw/master/ips/ips0.list">Ultimate Hosts Blacklist IP</a><br>
+—<a href="https://github.com/Ultimate-Hosts-Blacklist/adblock-nocoin-list/raw/master/clean.list">Ultimate Hosts Blocklist - nocoin</a> (should already be in the above domains)<br>
+—<a href="https://github.com/Ultimate-Hosts-Blacklist/Add_Risk/raw/master/clean.list">Ultimate Hosts Blocklist - add.risk</a>  (should be on Ultimate Blacklist and StevenBlack)<br>
+—<a href="https://raw.githubusercontent.com/hectorm/hmirror/master/data/stevenblack/list.txt">StevenBlack plain text mirror</a> (may not be most recent, better off creating script to mirror yoursef)<br>
+<a href="https://o0.pages.dev/Lite/domains.txt">1Hosts lite</a><br>
+<a href="https://o0.pages.dev/Pro/domains.txt">1Hosts Pro</a><br>
+<a href="https://pgl.yoyo.org/adservers/serverlist.php?hostformat=plain">YoYo</a><br>
+<a href="https://malware-filter.gitlab.io/malware-filter/tracking-data.txt">urlHaus - Tracking Javascript</a><br>
+<a href="https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/NoFormatting/cpbl-ctld.txt">CombinedPrivacy</a><br>
+<a href="https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/NoFormatting/cpbl-wildcard-blacklist.txt">CombinedPrivacy - Wildcards</a><br>
+<a href="https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/combined-final.cidr">CombinedPrivacy - IP</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/ads-nl.txt">The Block List - ads</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/phishing-nl.txt">The Block List - phishing</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/redirect-nl.txt">The Block List - redirect</a> (block sites that redirect from intended site)<br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/tracking-nl.txt">The Block list - tracking</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/adobe-nl.txt">The Block List - Adobe telemetry</a><br>
+<a href="https://raw.githubusercontent.com/jkrejcha/AdmiraList/master/AdmiraList.txt">Admiral List</a><br>
+<a href="https://github.com/DandelionSprout/adfilt/raw/master/AdGuard%20Home%20Compilation%20List/AdGuardHomeCompilationListIPs.txt">AdBlock-Dandelion IP</a><br>
+<a href="https://github.com/DandelionSprout/adfilt/raw/master/AdGuard%20Home%20Compilation%20List/TopDescription-Notifications.notlist">AdGuard-Dandelion Webpush</a><br>
+<a href="https://github.com/DandelionSprout/adfilt/raw/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareDomains.txt">Dandelion Antimalware</a><br>
+<a href="https://github.com/DandelionSprout/adfilt/raw/master/Alternate%20versions%20Anti-Malware%20List/Dandelion%20Sprout's%20and%20other%20adblocker%20lists'%20IPs.ipset">Dandelion IP</a><br>
+<a href="https://github.com/DandelionSprout/adfilt/raw/master/AdGuardHomeDisallowedIPs.txt">Dandelion presumed hostile IP</a><br>
+<a href="https://github.com/matomo-org/referrer-spam-list/raw/master/spammers.txt">Matomo spam</a><br>
+<a href="https://v.firebog.net/hosts/neohostsbasic.txt">NeoHosts Basic</a><br>
+<a href="https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt">Pi-hole Stuff</a><br>
+<a href="https://v.firebog.net/hosts/AdguardDNS.txt">Firebog - AdGuard DNS</a><br>
+<a href="https://v.firebog.net/hosts/Admiral.txt">Firebog - Admiral</a><br>
+<a href="https://v.firebog.net/hosts/Easylist.txt">Firebox - Ad Easy List</a><br>
+<a href="https://github.com/bigdargon/hostsVN/raw/master/source/adservers-all.txt">HostsVN Adservers</a><br>
+<a href="https://v.firebog.net/hosts/Easyprivacy.txt">Firebog - Easy Privacy</a><br>
+<a href="https://v.firebog.net/hosts/Prigent-Ads.txt">Firebog - UT Capitole</a><br>
+<a href="https://hostfiles.frogeye.fr/firstparty-trackers.txt">Frogeye First-party Trackers</a><br>
+<a href="https://hostfiles.frogeye.fr/multiparty-trackers.txt">Frogeye Multi-party Trackers</a><br>
+<a href="https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/android-tracking.txt">Perflyst - Android Tracking</a> (No updates in 1 year)<br>
+<a href="https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/malware.list?ref_type=heads">NoTrack Malware</a><br>
+<a href="https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/trackers.list?ref_type=heads">NoTrack Tracker</a><br>
+<a href="https://gitlab.com/quidsup/notrack-annoyance-blocklist/-/raw/master/annoyance.list?ref_type=heads">NoTrack Annoyances</a><br>
+<a href="https://osint.digitalside.it/Threat-Intel/lists/latestips.txt">ThreatIntel Malware - IP</a><br>
+<a href="https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt">ThreatIntel Malware - Domain</a><br>
+<a href="https://osint.digitalside.it/Threat-Intel/lists/latestips.txt">ThreatIntel Latest Tips - IP</a><br>
+<a href="https://osint.digitalside.it/Threat-Intel/lists/latesturls.txt">ThreatIntel latesturl</a><br>
+<a href="https://v.firebog.net/hosts/Prigent-Crypto.txt">Firebog UT Capitole - Cryptojacking</a><br>
+<a href="https://v.firebog.net/hosts/Prigent-Malware.txt">Firebog UT Capitole - Malware</a><br>
+<a href="https://phishing.army/download/phishing_army_blocklist_extended.txt">Phishing Army</a><br>
+<a href="https://github.com/RPiList/specials/raw/master/DNSMASQ/easylist">Rpilist Easylist</a><br>
+<a href="https://raw.githubusercontent.com/RPiList/specials/master/DNSMASQ/malware">Rpilist Malware</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/domains/multi.txt">Hagezi Blocklist - Normal</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/hosts/pro.plus.txt">Hagezi Blocklist - Pro++</a><br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/domains/tif.txt">Hagezi Threat Intelligence</a><br>
+<a href="https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts">AssoEchap - Stalkerware</a><br>
+<a href="https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains-online.txt">urlHaus - Malicious - IP</a><br>
+<a href="https://malware-filter.gitlab.io/malware-filter/phishing-filter-domains.txt">urlHaus - Phishing</a><br>
+<a href="https://raw.githubusercontent.com/ph00lt0/blocklists/master/pihole-blocklist.txt">ph00lt0 Blocklist</a><br>
+<a href="https://github.com/x0uid/SpotifyAdBlock/blob/master/SpotifyBlocklist.txt">Spotify Blocklist</a><br>
+<a href="https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADomains.txt">KAD Hosts</a><br>
+<a href="https://github.com/zoonderkins/blahdns/raw/master/hosts/blacklist.txt">BlahDNS Blacklist</a> 
+<a href="https://oooo.b-cdn.net/blahdns/blahdns_domains.txt">BlahDNS Blacklist 2</a><br>
+<a href="https://airvpn.org/api/dns_lists/?code=air_malware&amp;block=0.0.0.0&amp;style=domains">AirVPN - Malware</a><br>
+<a href="https://airvpn.org/api/dns_lists/?code=air_cryptojacking&amp;block=0.0.0.0&amp;style=domains">AirVPN - Cryptojacking</a><br>
+<a href="https://airvpn.org/api/dns_lists/?code=air_ads&amp;block=0.0.0.0&amp;style=domains">AirVPN - Ads</a><br>
+<a href="https://github.com/nickspaargaren/no-google/raw/master/pihole-google.txt">No-google Blocklist</a><br>
+<a href="https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt">LoyalSoldier Blocklist</a><br>
+<a href="https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt">LoyalSoldier Windows Spy</a><br>
+<a href="https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-extra.txt">LoyalSoldier Windows Extra</a><br>
+<a href="https://github.com/scafroglia93/blocklists/raw/master/blocklists-meta.txt">Scafroglia93 Meta Blocklist</a> (Meta as in Facebook)<br>
+<a href="https://rescure.fruxlabs.com/rescure_domain_blacklist.txt">Rescure Malicious Domain</a><br>
+<a href="https://github.com/stamparm/blackbook/raw/master/blackbook.txt">Blackbook - Malware</a><br>
+<a href="https://raw.githubusercontent.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/master/_generator_lists/bad-referrers.list">Nginx Ultimate Bot Blocker - Bad Referrers</a><br>
+<a href="https://raw.githubusercontent.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/master/_generator_lists/fake-googlebots.list">Nginx Ultimate Bot Blocker - Fake Googlebot IP</a><br>
+<a href="https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset">Firehold IP Blocklist - Level 1</a> (low false positives)<br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/abuse-nl.txt">BlockListProject Abuse</a> (sites meant to deceive)<br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/ads-nl.txt">BlockListProject Ads</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/crypto-nl.txt">BlockListProject Cryptojacking</a> (can break normal crypto sites)<br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/malware-nl.txt">BlockListProject Malware</a> (sites that host malware)<br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/phishing-nl.txt">BlockListProject Phishing</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/ransomware-nl.txt">BlockListProject Ransomeware</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/redirect-nl.txt">BlockListProject Redirect</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/tracking-nl.txt">BlockListProject Tracking</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/smart-tv-nl.txt">BlockListProject SmartTV</a><br>
+<a href="https://blocklistproject.github.io/Lists/alt-version/adobe-nl.txt">BlockListProject Adobe Telemetry</a><br>
+<a href="https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/domains.txt">Amnesty International Spyware</a><br>
+<a href="https://www.technoy.de/lists/blocklist.txt">Techynoy Ads</a><br>
+<a href="https://www.technoy.de/lists/malware.txt">Technoy Malware</a><br>
+<a href="https://github.com/elliotwutingfeng/Inversion-DNSBL-Blocklists/blob/main/Google_hostnames_light.txt?raw=true">Inversion Malicious Blocklist</a><br>
+<a href="https://github.com/elliotwutingfeng/Inversion-DNSBL-Blocklists/blob/main/Google_ipv4.txt?raw=true">Inversion Malicious Blocklist - IP</a><br>
+<a href="https://azorult-tracker.net/api/list/domain?format=plain">AZOrult Malware</a><br>
+<a href="https://github.com/elliotwutingfeng/GlobalAntiScamOrg-blocklist/blob/main/global-anti-scam-org-scam-urls.txt?raw=true">Global Anti-Scam</a><br>
+<a href="https://github.com/elliotwutingfeng/GlobalAntiScamOrg-blocklist/blob/main/global-anti-scam-org-scam-ips.txt?raw=true">Global Anti-Scam - IP</a><br>
+<a href="https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt">Maltrail Malware</a><br>
+<a href="https://www.stopforumspam.com/downloads/toxic_domains_whole.txt">StopForumSpam Toxic Domains</a><br>
+<a href="https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt">Disconnect.me Simple Ads</a> (not sure how well it is updated)<br>
+<a href="https://raw.githubusercontent.com/erkexzcx/disconnectme-pihole/master/entities.txt">disconnectme-pihole - entities</a><br>
+<a href="https://raw.githubusercontent.com/erkexzcx/disconnectme-pihole/master/services.txt">disconnectme-pihole - servers</a>  </p>
+

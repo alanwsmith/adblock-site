@@ -1,0 +1,11 @@
+<p>Should have compatability with other browser extension lists like uBo or adguard browser.<br>
+<a href="https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/experimental.txt">Brave Experimental</a> (may break some websites)<br>
+<a href="https://github.com/brave/adblock-lists/raw/master/brave-lists/brave-firstparty.txt">Brave First Party</a><br>
+<a href="https://raw.githubusercontent.com/ph00lt0/blocklists/master/blocklist.txt">ph00lt0 Blocklist</a> (uBO/AdGuard Home/Brave/Hosts)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt">Hagezi Blocklist - Normal</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt">Hagezi Blocklist - Pro++</a>  (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt">Hagezi Threat Intelligence</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt">Hagezi DNS-bypass Blocklist</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt">Hagezi Dynamic DNS blocking</a> (uBo/Adblock+/AdGuard Home/Pi-hole/Brave)<br>
+<a href="https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Formats/GoodbyeAds-AdBlock-Filter.txt">GoodbyeAds</a> (uBo/Adblock Home/Adblock+/Brave)  </p>
+
