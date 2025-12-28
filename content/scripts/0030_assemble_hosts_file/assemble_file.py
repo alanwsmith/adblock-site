@@ -10,6 +10,8 @@ source_dir = "../0020_download_hostname_lists/downloads"
 
 domains = []
 
+allow_domains = [r'\.github\.com$']
+
 def entries():
     d_set = set(domains)
     d_list = list(d_set)
@@ -49,8 +51,9 @@ def process_file(path):
             line = line.strip()
             parts = re.split(r'\s+', line)
             if parts[0] == "0.0.0.0":
-                if re.search(r'\S\.\D+$', parts[1]):
-                    domains.append(parts[1])
+                if re.search(r'\S\.[a-zA-Z]+$', parts[1]):
+                    if not re.search(r'#', parts[1]):
+                        domains.append(parts[1])
 
 
 def sources():

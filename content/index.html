@@ -5,6 +5,19 @@
     <h1>/etc/hosts Ad Blocking Entries</h1>
   </hgroup>
 
+
+<div class="info-border default-margin default-padding default-border-radius default-flow">
+  <p>Head's Up: There's a lot in this.
+  Don't be surprised if you need to remove some entries
+    because they take out part of a site.</p>
+
+  <p>The file is also ~105MB. It doesn't seem to be affecting
+    my macbook, but your mileage may vary.</p> 
+
+</div>
+
+<h2>Overview</h2>
+
   <p>I pulled the hostname blocking entries from the 
   files on 
 <a href="https://curatedhub.github.io/CuratedHub/lists/domain_blacklists/">
@@ -16,13 +29,22 @@
 
 <pre class="small-font-size default-margin">[! include "scripts/0010_get_hostname_urls/output.txt" !]</pre>
 
-<p>Here's the links to:</p>
+
+<h2>The File</h2>
+
+<p>The file is ~105MB. Use at your own discretion:</p>
 
 <ul>
-<li><a href="/hosts.txt" download>download the file</a></li>
-<li><a href="/hosts.txt">view the raw file</a></li>
+<li><a href="/hosts.txt" download>Download the file</a></li>
+<li><a href="/hosts.txt">View the raw file</a></li>
 </ul>
 
+
+<h2>The Source</h2>
+
+<p>The scripts I used to assemble the file are here:
+  <a href="[@ json._config.site.github_url @]">[@ json._config.site.github_url @]</a>
+</p>
 
 
 
