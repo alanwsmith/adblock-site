@@ -24,7 +24,7 @@ def make_filename(string):
     return f"{download_dir}/{date}-{hash}.txt"
 
 def make_file_list():
-    with open("../0010_get_urls/output.txt") as _in:
+    with open("../0010_get_hostname_urls/output.txt") as _in:
         for line in _in.read().splitlines():
             files.append((line, make_filename(line)))
 
