@@ -1,9 +1,9 @@
 {
   "site": {
-    "description": "",
-    "domain_without_trailing_slash": "www.alanwsmith.com",
+    "description": "a combined /etc/hosts file for ad blocking",
+    "domain_without_trailing_slash": "adblock.alanwsmith.com",
     "favicon_root": "/favicons",
-    "github_url": "https://github.com/alanwsmith/",
+    "github_url": "https://github.com/alanwsmith/adblock-site",
     "og_image_rel_path": "/images/og-image.jpg",
     "title": ""
   }
